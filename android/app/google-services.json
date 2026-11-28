@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "941074241343",
+    "project_id": "fixkh-c9f57",
+    "storage_bucket": "fixkh-c9f57.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:941074241343:android:e6a383a5e9d57fcae1a58a",
+        "android_client_info": {
+          "package_name": "com.example.fix_kh"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCepFzh3bp4XuFnUNThfcklG3qQzHZ6oH0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
